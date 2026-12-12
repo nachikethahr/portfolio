@@ -1,0 +1,20 @@
+# Nachiketha H R
+
+> Personal portfolio focused on cybersecurity, penetration testing, security engineering and photography. The website documents practical lab experience and projects at different stages of development.
+
+## Portfolio
+- [Home](https://nachikethahr.vercel.app/): Professional identity and overview.
+- [About](https://nachikethahr.vercel.app/#about): Background and interests.
+- [Experience](https://nachikethahr.vercel.app/#experience): Cybersecurity internship at Pragyan EduSec LLP, February–May 2026, and engineering education.
+- [Projects](https://nachikethahr.vercel.app/#projects): Private Messenger (in development), network security monitoring, vulnerability assessment lab and web application security practice.
+- [Research](https://nachikethahr.vercel.app/#research): Authorized lab practice and planned technical publications.
+- [Expertise](https://nachikethahr.vercel.app/#expertise): Web security, networks, systems and programming.
+- [Current work](https://nachikethahr.vercel.app/#now): Current learning and development goals.
+- [Photography](https://nachikethahr.vercel.app/#photography): Creative interests and photography journal.
+- [Credentials](https://nachikethahr.vercel.app/#credentials): Education, training and credentials. CEH v13 and CPENT are training completed, not claimed certifications.
+- [Contact](https://nachikethahr.vercel.app/#contact): Professional links.
+
+## External profiles
+- [GitHub](https://github.com/nachikethahr)
+- [LinkedIn](https://www.linkedin.com/in/nachiketha-hr)
+- [Instagram](https://www.instagram.com/n_hr.17/)
